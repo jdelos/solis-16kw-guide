@@ -19,9 +19,9 @@
   <section class="hero">
     <div class="hero-copy">
       <p class="eyebrow">Interactive field guide · 16 kW split-phase hybrid inverter</p>
-      <h1>Understand the system.<br><em>Ask better questions.</em></h1>
-      <p class="lede">A visual guide to power paths, phase limits, and the reported backup-mode fault. Built to support a safe, precise conversation with the installer—not to replace electrical testing.</p>
-      <div class="hero-actions"><a class="button primary" href="#architecture">Explore system</a><a class="button secondary" href="#checklist">Prepare inspection</a></div>
+      <h1>Understand the system.<br><em>See every connection.</em></h1>
+      <p class="lede">A visual guide for Egbert showing how utility, solar, battery, EV charging, and protected loads connect to the inverter—and how those paths change during an outage.</p>
+      <div class="hero-actions"><a class="button primary" href="#architecture">See connections</a><a class="button secondary" href="#loading">Understand phase loading</a></div>
     </div>
     <div class="hero-status" aria-label="System overview">
       <div class="pulse"></div><span class="status-label">SYSTEM MODEL</span><strong>S6-EH2P16K03<br>-SV-YD-L</strong>
@@ -53,9 +53,15 @@
         <g class="node ev"><rect x="145" y="445" width="135" height="100" rx="12"/><path d="M185 475h55v42h-55zM198 475v-12h30v12M196 497h34"/><text x="212" y="570">EV CHARGER</text></g>
         <g class="node smart"><rect x="790" y="445" width="260" height="100" rx="12"/><path d="M820 480h36M820 495h36M820 510h36"/><text x="945" y="478">CONFIGURABLE SMART PORT</text><text class="sub" x="945" y="503">Generator · AC-coupled PV · managed load</text><text class="sub" x="945" y="522">One selected application</text></g>
         <g class="port-tag"><rect x="458" y="245" width="62" height="22" rx="11"/><text x="489" y="260">GRID</text><rect x="680" y="245" width="72" height="22" rx="11"/><text x="716" y="260">BACKUP</text><rect x="680" y="315" width="72" height="22" rx="11"/><text x="716" y="330">SMART</text></g>
+        <g class="manual-tags" aria-label="Manual references">
+          <a href="https://www.manualslib.com/manual/4323487/Solis-S6-Eh2p10k03-Sv-Yd-L.html?page=22" target="_blank" rel="noopener"><rect x="805" y="405" width="180" height="24" rx="12"/><text x="895" y="421">MANUAL §4.4 · P.22 ↗</text></a>
+          <a href="https://www.manualslib.com/manual/4323487/Solis-S6-Eh2p10k03-Sv-Yd-L.html?page=46" target="_blank" rel="noopener"><rect x="835" y="555" width="170" height="24" rx="12"/><text x="920" y="571">MANUAL §5.10 · P.46 ↗</text></a>
+          <a href="https://www.manualslib.com/manual/4323487/Solis-S6-Eh2p10k03-Sv-Yd-L.html?page=47" target="_blank" rel="noopener"><rect x="455" y="385" width="290" height="24" rx="12"/><text x="600" y="401">AC TERMINALS · MANUAL P.47 ↗</text></a>
+        </g>
         <g class="grid-off"><path d="M120 205l36 36M156 205l-36 36"/><text x="138" y="190">UTILITY OFF</text></g>
       </svg>
       <div class="legend"><span><i class="green"></i>Available power path</span><span><i class="blue"></i>Grid exchange</span><span><i class="grey"></i>Inactive / isolated</span><span class="mode-note" id="mode-note">Utility, PV, and battery can serve grid-side loads through the bidirectional GRID port.</span></div>
+      <div class="diagram-sources" aria-label="Diagram manual references"><strong>Manual references shown in diagram:</strong><a href="https://www.manualslib.com/manual/4323487/Solis-S6-Eh2p10k03-Sv-Yd-L.html?page=22" target="_blank" rel="noopener">§4.4 backup behavior, p.22</a><a href="https://www.manualslib.com/manual/4323487/Solis-S6-Eh2p10k03-Sv-Yd-L.html?page=46" target="_blank" rel="noopener">§5.10 Smart Port, p.46</a><a href="https://www.manualslib.com/manual/4323487/Solis-S6-Eh2p10k03-Sv-Yd-L.html?page=47" target="_blank" rel="noopener">AC terminal diagram, p.47</a></div>
     </div>
     <div class="architecture-notes">
       <article><span>GRID</span><h3>Bidirectional connection</h3><p>Imports from utility and exports inverter power. Solar—and battery when configured to discharge—can reach the EV charger through this port without placing it in the protected island.</p></article>
